@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-01T22:00:00-05:00",
- "note": "Tue Dec 1 evening ~10:00pm ET. Dec 1 Daily Schoology Summary arrived (Overdue Submissions is a section of that email; no separate overdue email). Isaac: Practice Journal Weeks 3 & 4 OVERDUE (due Mon Nov 30, 1 day). New scores: Unit 3 Practice 1/1, Freedom on the Menu WS-11/30 2/2. Submitted Lesson 15: Decimal Multiplication Nov 30 at 2:01pm. Desmond: Overdue Submissions empty; submitted Practice Journal W3&4 Nov 30 at 7:09am (completed). Lesson 14 dropped — not in the Dec 1 overdue list. Due tonight 11:59pm: Mapping Perspectives (both), Desmond Lesson 2 Check. Desmond Lesson 15: Decimal Multiplication was due 9:00am (listed in the 6am summary; not in overdue there, and no later overdue email arrived). Mr. Timm (PE update posted Nov 30 7:47am, in the Dec 1 Daily Recent Activity): if you received a 0 for not turning in your fitness sheet, you may turn it in up until Friday for some credit; bowling quiz Tuesday B day and Wednesday A day; bring a pencil. ParentSquare: Moraine Family Movie Night (Elf) registration closes Wed Dec 2; Parent Camp Sat Dec 5 9:00am–12:30pm at Northville High School (free). NPS Board of Education agendas for the Dec 1 5:30pm / 6:30pm meetings arrived Mon evening (meetings already past by this update). No FinalForms mail since Nov 30. No new teacher emails after the Nov 30 3:30pm cutoff. Hillside/Moraine/district/athletics calendars are not on the Google Calendar account (only personal, Family, holidays, and a busy/free import); calendars not re-pulled. No browser portal pulls.",
+ "updated": "2026-12-02T06:50:00-05:00",
+ "note": "Wed Dec 2 ~6:50am ET. Dec 2 Daily Schoology Summary arrived (Dax, Desmond, Isaac). Overdue Submissions is empty for both boys. Isaac's Practice Journal Weeks 3 & 4 (was overdue Dec 1) is no longer in the overdue list; no email says it was submitted, so it is not marked completed. New scores: Desmond Measurement Practice Quiz 5/6, Lesson 2 Check 4/5, Physical Properties EdPuzzle 5/5, Greensboro Sit-in Videos Comp. Questions 6/8, EF Venn Diagram 1/1, EF Le/la chart 1/1, Mapping Perspectives mastery check 2/2 (both boys); Isaac Lesson 1 Check 2/3. Thu Dec 3: Pixel Art (both, 9:00am), Desmond Chap. 6-8 notes and quiz (2:59pm), December Concert Assessment (both, 11:59pm) and Band Concert 6:00pm (arrive 5:40pm). Fri Dec 4: Measurement Assessment (Desmond), IaS Vocab (both, 11:59pm), Concert Reflection. Mr. Timm PE: fitness sheet may be turned in until Friday for some credit. ParentSquare: Moraine Elf movie night registration closes today; Parent Camp Sat Dec 5. No new FinalForms or teacher mail. Calendars are not on the Google Calendar account and were not re-pulled. No browser portal pulls.",
  "kids": [
   {
    "id": "isaac",
@@ -243,10 +243,10 @@
    "kid": "isaac",
    "course": "ARTS-BAND 6",
    "due": "2026-11-30T23:59:00-05:00",
-   "status": "overdue",
+   "status": "upcoming",
    "url": "https://app.schoology.com/course/8505185773/preview/126048205/parent?url=assignment/8620564023",
-   "verified": "2026-12-01 daily summary",
-   "note": "OVERDUE in the Dec 1 Daily Schoology Summary (due Mon Nov 30 11:59pm, 1 day overdue). Locks 12/13. Isaac's Overdue Submissions listed this as the only overdue item."
+   "verified": "2026-12-02 daily summary",
+   "note": "Was OVERDUE in the Dec 1 summary (due Mon Nov 30). Not in the Dec 2 Overdue Submissions (section empty) and no email says it was submitted, so not marked completed."
   },
   {
    "id": "desmond-practice-journal-w34-20261130",
@@ -351,8 +351,8 @@
    "course": "INDIVIDUALS AND SOCIETIES 6: Tumolo IaS Hr. 4",
    "due": "2026-12-01T23:59:00-05:00",
    "status": "upcoming",
-   "verified": "2026-12-01 daily summary",
-   "note": "Due Tue Dec 1 11:59pm per the Dec 1 Daily Schoology Summary."
+   "verified": "2026-12-02 daily summary",
+   "note": "Due Tue Dec 1 11:59pm per the Dec 1 Daily Schoology Summary. Dec 2 summary: Practice Mastery Check - Mapping Perspectives scored 2/2."
   },
   {
    "id": "isaac-dec-concert-assessment-20261203",
@@ -391,8 +391,8 @@
    "course": "INDIVIDUALS AND SOCIETIES 6: Tumolo IaS Hr. 4",
    "due": "2026-12-01T23:59:00-05:00",
    "status": "upcoming",
-   "verified": "2026-12-01 daily summary",
-   "note": "Due Tue Dec 1 11:59pm per the Dec 1 Daily Schoology Summary."
+   "verified": "2026-12-02 daily summary",
+   "note": "Due Tue Dec 1 11:59pm per the Dec 1 Daily Schoology Summary. Dec 2 summary: Practice Mastery Check - Mapping Perspectives scored 2/2."
   },
   {
    "id": "desmond-dec-concert-assessment-20261203",
@@ -460,10 +460,11 @@
    "kid": "desmond",
    "course": "SCIENCES 6: 2nd Hour",
    "due": "2026-12-01T23:59:00-05:00",
-   "status": "upcoming",
+   "status": "completed",
    "url": "https://app.schoology.com/course/8505187889/preview/126048204/parent?url=assignment/8663145619",
-   "verified": "2026-12-01 daily summary",
-   "note": "Due Tue Dec 1 11:59pm per the Dec 1 Daily Schoology Summary."
+   "verified": "2026-12-02 daily summary",
+   "note": "Scored 4/5, submitted Dec 1 at 9:49am (Dec 2 Daily Summary).",
+   "completedAt": "2026-12-01"
   },
   {
    "id": "desmond-measurement-assessment-20261204",
@@ -607,6 +608,28 @@
    "url": "https://app.schoology.com/course/8505187335/preview/126048205/parent?url=assignment/8665105891",
    "verified": "2026-12-01 daily summary",
    "note": "Scored 2/2 in the Dec 1 Daily Schoology Summary grade list. Stays ~5 days."
+  },
+  {
+   "id": "isaac-pixel-art-multdec-20261203",
+   "title": "Practice - Multiplying Decimals Pixel Art",
+   "kid": "isaac",
+   "course": "ADVANCED MATHEMATICS 6: 3rd Hour",
+   "due": "2026-12-03T09:00:00-05:00",
+   "status": "upcoming",
+   "url": "https://app.schoology.com/course/8505185403/preview/126048205/parent?url=assignment/8649003086",
+   "verified": "2026-12-02 daily summary",
+   "note": "Listed on the Schoology calendar for Thu Dec 3, 9:00am."
+  },
+  {
+   "id": "desmond-pixel-art-multdec-20261203",
+   "title": "Practice - Multiplying Decimals Pixel Art",
+   "kid": "desmond",
+   "course": "ADVANCED MATHEMATICS 6: 3rd Hour",
+   "due": "2026-12-03T09:00:00-05:00",
+   "status": "upcoming",
+   "url": "https://app.schoology.com/course/8505185403/preview/126048204/parent?url=assignment/8649003086",
+   "verified": "2026-12-02 daily summary",
+   "note": "Listed on the Schoology calendar for Thu Dec 3, 9:00am."
   }
  ],
  "activities": [
@@ -681,14 +704,6 @@
    "note": "Schoology calendar also lists Band Concert Thu Dec 3, 6:00pm for both boys (matches the Hillside 6th Grade Band Concert item)."
   },
   {
-   "title": "Hillside Winter Running Program (6 Mile Track Club) - optional",
-   "when": "2026-11-24",
-   "kid": "both",
-   "source": "FinalForms from Coach Kurt Bartel (Hillside Middle School Athletics) Sun Nov 15 ~7:48pm ET",
-   "url": "https://northville-mi.finalforms.com/documents/baaa5c8f-ebba-4849-831a-97e52ac66f45/download",
-   "note": "Optional winter conditioning program, late Nov to early March, Tuesdays and Thursdays 3-4:30pm at the Schoolcraft Sports Dome, coached by NHS staff; about 10 Hillside athletes signed up so far. Register online at https://www.sixmiletrackclub.org/ or mail the flyer to Northville High School. Track info meeting early February; track season early April or late March. Email did not name a child. Registration/money is draft-only via Chief. (Coach's email; no calendar entry to compare.)"
-  },
-  {
    "title": "Hillside: Learner to Leader service series (informational)",
    "kid": "both",
    "source": "ParentSquare Hillside Middle School Thu Nov 19 ~2:13pm ET",
@@ -700,13 +715,6 @@
    "source": "ParentSquare Hillside (William Jones) Thu Nov 19 ~7:08pm ET",
    "url": "https://www.customink.com/fundraising/unified-raiders-fundraiser-26-27?utm_campaign=desktop-campaign-page-share-v3&utm_content=unified-raiders-fundraiser-26-27&utm_medium=social&utm_source=copy-link",
    "note": "T-shirt/sweatshirt fundraiser for Unified Raiders inclusion programming; 4 orders short of the minimum. MONEY: draft-only via Chief."
-  },
-  {
-   "title": "NHS safety update (informational)",
-   "when": "2026-11-22",
-   "kid": "both",
-   "source": "ParentSquare Northville Public Schools, Sun Nov 22",
-   "note": "Overseas call Saturday evening claimed NHS was a target; NTPD found it not credible and NHS continues regular scheduling. Informational for Isaac/Desmond's district."
   },
   {
    "title": "Moraine PTA Holiday GiftCrowd now open (optional)",
