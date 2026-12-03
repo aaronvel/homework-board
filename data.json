@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T06:45:00-05:00",
- "note": "Thu Dec 3 ~6:45am ET. Dec 3 Daily Schoology Summary arrived (Dax, Desmond, Isaac). Overdue Submissions is empty for all three. Both boys submitted Practice - Multiplying Decimals Pixel Art Dec 2 (marked completed). New scores: Peardeck Lesson 5.1 2/2 (both), Desmond NewsELA Article and Quiz 8/8 and Bowling Quiz C, Isaac Absorption Assessment 6/8, Bowling Quiz A, Civil Rights Newsela 12/2 A+. Due tonight 11:59pm: IaS Practice Mastery Check (both), December Concert Assessment (both), Isaac Science Activities 2.2 & 2.3, Lesson 2 Check, Measurement Practice Quiz Part 1. Desmond Chap. 6-8 notes and quiz 2:59pm. Band Concert 6:00pm (arrive 5:40pm). Fri Dec 4: Desmond Measurement Assessment, IaS Vocab (both), Concert Reflection. Tue Dec 8 Isaac French Quiz Unit 3. No new ParentSquare, FinalForms or teacher mail since Dec 2. Calendars not re-pulled. No browser portal pulls.",
+ "updated": "2026-12-03T15:40:00-05:00",
+ "note": "Thu Dec 3 ~6:45am ET. Dec 3 Daily Schoology Summary arrived (Dax, Desmond, Isaac). Overdue Submissions is empty for all three. Both boys submitted Practice - Multiplying Decimals Pixel Art Dec 2 (marked completed). New scores: Peardeck Lesson 5.1 2/2 (both), Desmond NewsELA Article and Quiz 8/8 and Bowling Quiz C, Isaac Absorption Assessment 6/8, Bowling Quiz A, Civil Rights Newsela 12/2 A+. Due tonight 11:59pm: IaS Practice Mastery Check (both), December Concert Assessment (both), Isaac Science Activities 2.2 & 2.3, Lesson 2 Check, Measurement Practice Quiz Part 1. Desmond Chap. 6-8 notes and quiz 2:59pm. Band Concert 6:00pm (arrive 5:40pm). Fri Dec 4: Desmond Measurement Assessment, IaS Vocab (both), Concert Reflection. Tue Dec 8 Isaac French Quiz Unit 3. No new ParentSquare, FinalForms or teacher mail since Dec 2. Calendars not re-pulled. No browser portal pulls. | Thu Dec 3 ~3:40pm ET afternoon watch: no new Schoology email since the morning Daily Summary; no overdue per the morning Overdue Submissions (empty). New ParentSquare (NPS): NEF Parent Camp reminder, Sat Dec 5 9:00am-12:30pm at Northville High School (informational). Tonight: Hillside 6th Grade Band Concert 6:00pm (arrive 5:40pm). Calendars not re-pulled.",
  "kids": [
   {
    "id": "isaac",
@@ -781,5 +781,15 @@
    "note": "Mr. Timm: if you received a 0 for not turning in your fitness sheet, he will allow you to turn it in up until Friday for some credit. Also quiz for bowling on Tuesday B day and Wednesday for A day. Bring a pencil. (Desmond already submitted his Fitness Sheet Nov 29 4:07pm. The post does not name a child.)"
   }
  ],
- "events": []
+ "events": [
+  {
+   "title": "NEF Parent Camp (parents/caregivers, free)",
+   "when": "2026-12-05T09:00:00-05:00",
+   "end": "2026-12-05T12:30:00-05:00",
+   "where": "Northville High School",
+   "kid": "both",
+   "source": "ParentSquare Northville Public Schools Thu Dec 3 ~1:32pm ET",
+   "note": "Doors 8:30am. Informational for parents; free Drama Kids programming needs separate registration."
+  }
+ ]
 }
