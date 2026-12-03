@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T15:35:00-05:00",
- "note": "Wed Dec 2 ~3:35pm ET afternoon check: no new Schoology, FinalForms, ParentSquare or teacher email since the 6:50am update. Wed Dec 2 ~6:50am ET. Dec 2 Daily Schoology Summary arrived (Dax, Desmond, Isaac). Overdue Submissions is empty for both boys. Isaac's Practice Journal Weeks 3 & 4 (was overdue Dec 1) is no longer in the overdue list; no email says it was submitted, so it is not marked completed. New scores: Desmond Measurement Practice Quiz 5/6, Lesson 2 Check 4/5, Physical Properties EdPuzzle 5/5, Greensboro Sit-in Videos Comp. Questions 6/8, EF Venn Diagram 1/1, EF Le/la chart 1/1, Mapping Perspectives mastery check 2/2 (both boys); Isaac Lesson 1 Check 2/3. Thu Dec 3: Pixel Art (both, 9:00am), Desmond Chap. 6-8 notes and quiz (2:59pm), December Concert Assessment (both, 11:59pm) and Band Concert 6:00pm (arrive 5:40pm). Fri Dec 4: Measurement Assessment (Desmond), IaS Vocab (both, 11:59pm), Concert Reflection. Mr. Timm PE: fitness sheet may be turned in until Friday for some credit. ParentSquare: Moraine Elf movie night registration closes today; Parent Camp Sat Dec 5. No new FinalForms or teacher mail. Calendars are not on the Google Calendar account and were not re-pulled. No browser portal pulls.",
+ "updated": "2026-12-03T06:45:00-05:00",
+ "note": "Thu Dec 3 ~6:45am ET. Dec 3 Daily Schoology Summary arrived (Dax, Desmond, Isaac). Overdue Submissions is empty for all three. Both boys submitted Practice - Multiplying Decimals Pixel Art Dec 2 (marked completed). New scores: Peardeck Lesson 5.1 2/2 (both), Desmond NewsELA Article and Quiz 8/8 and Bowling Quiz C, Isaac Absorption Assessment 6/8, Bowling Quiz A, Civil Rights Newsela 12/2 A+. Due tonight 11:59pm: IaS Practice Mastery Check (both), December Concert Assessment (both), Isaac Science Activities 2.2 & 2.3, Lesson 2 Check, Measurement Practice Quiz Part 1. Desmond Chap. 6-8 notes and quiz 2:59pm. Band Concert 6:00pm (arrive 5:40pm). Fri Dec 4: Desmond Measurement Assessment, IaS Vocab (both), Concert Reflection. Tue Dec 8 Isaac French Quiz Unit 3. No new ParentSquare, FinalForms or teacher mail since Dec 2. Calendars not re-pulled. No browser portal pulls.",
  "kids": [
   {
    "id": "isaac",
@@ -543,17 +543,6 @@
    "note": "Due Fri Dec 4 11:59pm per the Dec 1 Daily Schoology Summary."
   },
   {
-   "id": "isaac-french-day4-20261202",
-   "title": "Event: Day 4: Finish Carnegie Learning activities G-L, O and P",
-   "kid": "isaac",
-   "course": "LANG ACQ-FRENCH 6",
-   "due": "2026-12-02",
-   "status": "upcoming",
-   "url": "https://app.schoology.com/course/8505187257/preview/126048205/parent?url=event/8659725922/profile",
-   "verified": "2026-12-01 daily summary",
-   "note": "Wed Dec 2 per the Dec 1 Daily Schoology Summary calendar; no time given."
-  },
-  {
    "id": "isaac-french-day5-review-20261204",
    "title": "Event: Day 5: Review",
    "kid": "isaac",
@@ -615,10 +604,11 @@
    "kid": "isaac",
    "course": "ADVANCED MATHEMATICS 6: 3rd Hour",
    "due": "2026-12-03T09:00:00-05:00",
-   "status": "upcoming",
+   "status": "completed",
    "url": "https://app.schoology.com/course/8505185403/preview/126048205/parent?url=assignment/8649003086",
-   "verified": "2026-12-02 daily summary",
-   "note": "Listed on the Schoology calendar for Thu Dec 3, 9:00am."
+   "verified": "2026-12-03 daily summary",
+   "note": "The Dec 3 Daily Schoology Summary Recent Activity says Isaac submitted an item to Practice - Multiplying Decimals Pixel Art Dec 2 at 10:24 am. Stays ~5 days.",
+   "completedAt": "2026-12-02"
   },
   {
    "id": "desmond-pixel-art-multdec-20261203",
@@ -626,10 +616,61 @@
    "kid": "desmond",
    "course": "ADVANCED MATHEMATICS 6: 3rd Hour",
    "due": "2026-12-03T09:00:00-05:00",
-   "status": "upcoming",
+   "status": "completed",
    "url": "https://app.schoology.com/course/8505185403/preview/126048204/parent?url=assignment/8649003086",
-   "verified": "2026-12-02 daily summary",
-   "note": "Listed on the Schoology calendar for Thu Dec 3, 9:00am."
+   "verified": "2026-12-03 daily summary",
+   "note": "The Dec 3 Daily Schoology Summary Recent Activity says Desmond submitted an item to Practice - Multiplying Decimals Pixel Art Dec 2 at 10:39 am. Stays ~5 days.",
+   "completedAt": "2026-12-02"
+  },
+  {
+   "id": "isaac-ias-mastery-check-20261203",
+   "title": "U.2.2.5.3 - Practice Mastery Check - Compass and Direction",
+   "kid": "isaac",
+   "course": "INDIVIDUALS AND SOCIETIES 6: Tumolo IaS Hr. 4",
+   "due": "2026-12-03T23:59:00-05:00",
+   "status": "upcoming",
+   "verified": "2026-12-03 daily summary",
+   "note": "Listed as due Thu Dec 3 in the Dec 3 Daily Schoology Summary upcoming list. Not in Overdue."
+  },
+  {
+   "id": "desmond-ias-mastery-check-20261203",
+   "title": "U.2.2.5.3 - Practice Mastery Check - Compass and Direction",
+   "kid": "desmond",
+   "course": "INDIVIDUALS AND SOCIETIES 6: Tumolo IaS Hr. 4",
+   "due": "2026-12-03T23:59:00-05:00",
+   "status": "upcoming",
+   "verified": "2026-12-03 daily summary",
+   "note": "Listed as due Thu Dec 3 in the Dec 3 Daily Schoology Summary upcoming list. Not in Overdue."
+  },
+  {
+   "id": "isaac-sci-activities-2-2-2-3-20261203",
+   "title": "Activities 2.2 & 2.3 (external tool)",
+   "kid": "isaac",
+   "course": "SCIENCES 6: 2nd Hour",
+   "due": "2026-12-03T23:59:00-05:00",
+   "status": "upcoming",
+   "verified": "2026-12-03 daily summary",
+   "note": "Listed as due Thu Dec 3 in the Dec 3 Daily Schoology Summary upcoming list. Not in Overdue."
+  },
+  {
+   "id": "isaac-sci-lesson2-check-20261203",
+   "title": "Lesson 2 Check (Evidence of Learning)",
+   "kid": "isaac",
+   "course": "SCIENCES 6: 2nd Hour",
+   "due": "2026-12-03T23:59:00-05:00",
+   "status": "upcoming",
+   "verified": "2026-12-03 daily summary",
+   "note": "Listed as due Thu Dec 3 in the Dec 3 Daily Schoology Summary upcoming list. Not in Overdue."
+  },
+  {
+   "id": "isaac-sci-measure-quiz1-20261203",
+   "title": "Measurement Practice Quiz - Part 1 (Evidence of Learning)",
+   "kid": "isaac",
+   "course": "SCIENCES 6: 2nd Hour",
+   "due": "2026-12-03T23:59:00-05:00",
+   "status": "upcoming",
+   "verified": "2026-12-03 daily summary",
+   "note": "Listed as due Thu Dec 3 in the Dec 3 Daily Schoology Summary upcoming list. Not in Overdue."
   }
  ],
  "activities": [
@@ -722,14 +763,6 @@
    "source": "ParentSquare Moraine Elementary Wed Nov 25 ~11:07am ET",
    "url": "https://www.parentsquare.com/feeds/98029574",
    "note": "Voluntary group holiday gift for Moraine staff. MONEY: draft-only via Chief."
-  },
-  {
-   "title": "Moraine Family Movie Night (Elf): registration closes Wed Dec 2",
-   "when": "2026-12-02",
-   "kid": "dax",
-   "source": "ParentSquare Moraine Elementary Tue Dec 1 ~11:41am ET",
-   "url": "https://www.parentsquare.com/feeds/98419171",
-   "note": "Register by Wed Dec 2 for a holiday screening of Elf. Registration is free; pizza (whole or by the slice), popcorn bar, candy and drinks are available for purchase, with pre-order via https://moraine.givebacks.com/shop?category=6a5a5451-0faa-42ab-b8a0-53dc23d70ddc. Bring blankets or chairs for cozy seating. The email states the registration deadline but does not give the movie night date itself. MONEY: draft-only via Chief."
   },
   {
    "title": "Parent Camp: A Better You – Finding Balance in Parenting Through Well-Being",
