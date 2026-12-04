@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T06:55:00-05:00",
- "note": "Fri Dec 4 ~6:50am ET. Dec 4 Daily Schoology Summary arrived (Dax, Desmond, Isaac). Overdue: Isaac 2 (Sciences Lesson 2 Check; Measurement Practice Quiz - Part 1, both due Dec 3); Desmond 1 (Chap. 6-8 Quiz TWGTB-1963, due Dec 3 2:59pm); Dax none. Both boys' IaS Mastery Check graded A+ (completed Dec 3); Isaac Watsons Ch. 6-8 Quiz B. Today: Concert Reflection (both), Desmond Measurement Assessment, Isaac French Day 5 Review; due tonight 11:59pm: Escape Room (both), IaS Vocab Finding our Way (both). Next: Tue Dec 8 Isaac French Quiz Unit 3; Dec 11 Band vocab assessment. Sat Dec 5 NEF Parent Camp 9-12:30 at NHS. No new ParentSquare/FinalForms/teacher mail since Dec 3. Calendars not re-pulled. Band concert (Dec 3) dropped. No browser portal pulls.",
+ "updated": "2026-12-04T15:40:00-05:00",
+ "note": "Fri Dec 4 ~6:50am ET. Dec 4 Daily Schoology Summary arrived (Dax, Desmond, Isaac). Overdue: Isaac 2 (Sciences Lesson 2 Check; Measurement Practice Quiz - Part 1, both due Dec 3); Desmond 1 (Chap. 6-8 Quiz TWGTB-1963, due Dec 3 2:59pm); Dax none. Both boys' IaS Mastery Check graded A+ (completed Dec 3); Isaac Watsons Ch. 6-8 Quiz B. Today: Concert Reflection (both), Desmond Measurement Assessment, Isaac French Day 5 Review; due tonight 11:59pm: Escape Room (both), IaS Vocab Finding our Way (both). Next: Tue Dec 8 Isaac French Quiz Unit 3; Dec 11 Band vocab assessment. Sat Dec 5 NEF Parent Camp 9-12:30 at NHS. No new ParentSquare/FinalForms/teacher mail since Dec 3. Calendars not re-pulled. Band concert (Dec 3) dropped. No browser portal pulls. | 3:40pm update: no new Schoology email since the 6am Dec 4 summary (overdue unchanged). New mail: Mrs. Harris weekly science update (odors unit, informational); Hillside AR post: 2nd Q Book/Film should be finished by 12/16 (Cannistraro Academic Resource); Moraine Family Movie Night TONIGHT Dec 4 (ELF). Calendars not re-pulled.",
  "kids": [
   {
    "id": "isaac",
@@ -687,6 +687,13 @@
  ],
  "activities": [
   {
+   "title": "Hillside AR: 2nd Q Book/Film due by 12/16",
+   "kid": "both",
+   "when": "2026-12-16",
+   "source": "ParentSquare Hillside (Cannistraro Academic Resource) Fri Dec 4 ~12:40pm ET",
+   "note": "Post says 2nd quarter AR book/film should be finished by 12/16."
+  },
+  {
    "title": "NPS district safety update (informational)",
    "kid": "both",
    "source": "ParentSquare Northville Public Schools (Superintendent Dr. Webber) Mon Nov 16 ~1:37pm ET",
@@ -778,6 +785,14 @@
   }
  ],
  "events": [
+  {
+   "title": "Moraine Family Movie Night (ELF)",
+   "when": "2026-12-04T18:00:00-05:00",
+   "where": "Moraine Elementary",
+   "kid": "dax",
+   "source": "ParentSquare Moraine Elementary Fri Dec 4 ~2:06pm ET",
+   "note": "Tonight. Time not stated in the post; pizza, popcorn bar, candy and drinks for purchase. Bring blankets or chairs."
+  },
   {
    "title": "NEF Parent Camp (parents/caregivers, free)",
    "when": "2026-12-05T09:00:00-05:00",
