@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-03T15:40:00-05:00",
- "note": "Thu Dec 3 ~6:45am ET. Dec 3 Daily Schoology Summary arrived (Dax, Desmond, Isaac). Overdue Submissions is empty for all three. Both boys submitted Practice - Multiplying Decimals Pixel Art Dec 2 (marked completed). New scores: Peardeck Lesson 5.1 2/2 (both), Desmond NewsELA Article and Quiz 8/8 and Bowling Quiz C, Isaac Absorption Assessment 6/8, Bowling Quiz A, Civil Rights Newsela 12/2 A+. Due tonight 11:59pm: IaS Practice Mastery Check (both), December Concert Assessment (both), Isaac Science Activities 2.2 & 2.3, Lesson 2 Check, Measurement Practice Quiz Part 1. Desmond Chap. 6-8 notes and quiz 2:59pm. Band Concert 6:00pm (arrive 5:40pm). Fri Dec 4: Desmond Measurement Assessment, IaS Vocab (both), Concert Reflection. Tue Dec 8 Isaac French Quiz Unit 3. No new ParentSquare, FinalForms or teacher mail since Dec 2. Calendars not re-pulled. No browser portal pulls. | Thu Dec 3 ~3:40pm ET afternoon watch: no new Schoology email since the morning Daily Summary; no overdue per the morning Overdue Submissions (empty). New ParentSquare (NPS): NEF Parent Camp reminder, Sat Dec 5 9:00am-12:30pm at Northville High School (informational). Tonight: Hillside 6th Grade Band Concert 6:00pm (arrive 5:40pm). Calendars not re-pulled.",
+ "updated": "2026-12-04T06:55:00-05:00",
+ "note": "Fri Dec 4 ~6:50am ET. Dec 4 Daily Schoology Summary arrived (Dax, Desmond, Isaac). Overdue: Isaac 2 (Sciences Lesson 2 Check; Measurement Practice Quiz - Part 1, both due Dec 3); Desmond 1 (Chap. 6-8 Quiz TWGTB-1963, due Dec 3 2:59pm); Dax none. Both boys' IaS Mastery Check graded A+ (completed Dec 3); Isaac Watsons Ch. 6-8 Quiz B. Today: Concert Reflection (both), Desmond Measurement Assessment, Isaac French Day 5 Review; due tonight 11:59pm: Escape Room (both), IaS Vocab Finding our Way (both). Next: Tue Dec 8 Isaac French Quiz Unit 3; Dec 11 Band vocab assessment. Sat Dec 5 NEF Parent Camp 9-12:30 at NHS. No new ParentSquare/FinalForms/teacher mail since Dec 3. Calendars not re-pulled. Band concert (Dec 3) dropped. No browser portal pulls.",
  "kids": [
   {
    "id": "isaac",
@@ -365,16 +365,6 @@
    "note": "Due Thu Dec 3 11:59pm per the Nov 25 Daily Schoology Summary. Band item: draft-only via Chief if action needed."
   },
   {
-   "id": "isaac-band-concert-20261203",
-   "title": "Event: Band Concert (6:00 pm)",
-   "kid": "isaac",
-   "course": "ARTS-BAND 6",
-   "due": "2026-12-03T18:00:00-05:00",
-   "status": "upcoming",
-   "verified": "2026-12-01 daily summary",
-   "note": "Thu Dec 3 6:00 pm per the Nov 25 Daily Schoology Summary calendar."
-  },
-  {
    "id": "isaac-concert-reflection-20261204",
    "title": "Event: Concert Reflection using Schoology/Chromebook",
    "kid": "isaac",
@@ -403,16 +393,6 @@
    "status": "upcoming",
    "verified": "2026-12-01 daily summary",
    "note": "Due Thu Dec 3 11:59pm per the Nov 25 Daily Schoology Summary. Band item: draft-only via Chief if action needed."
-  },
-  {
-   "id": "desmond-band-concert-20261203",
-   "title": "Event: Band Concert (6:00 pm)",
-   "kid": "desmond",
-   "course": "ARTS-BAND 6",
-   "due": "2026-12-03T18:00:00-05:00",
-   "status": "upcoming",
-   "verified": "2026-12-01 daily summary",
-   "note": "Thu Dec 3 6:00 pm per the Nov 25 Daily Schoology Summary calendar."
   },
   {
    "id": "desmond-concert-reflection-20261204",
@@ -517,10 +497,10 @@
    "kid": "desmond",
    "course": "LANGUAGE AND LITERATURE 6",
    "due": "2026-12-03T14:59:00-05:00",
-   "status": "upcoming",
+   "status": "overdue",
    "url": "https://app.schoology.com/course/8505187334/preview/126048204/parent?url=assignment/8661604795",
-   "verified": "2026-12-01 daily summary",
-   "note": "Due Thu Dec 3 2:59pm per the Dec 1 Daily Schoology Summary."
+   "verified": "2026-12-04 daily summary",
+   "note": "Overdue per Dec 4 Daily Schoology Summary (due Thu Dec 3 2:59pm, 1 day overdue)."
   },
   {
    "id": "isaac-ias-vocab-finding-our-way-20261204",
@@ -628,9 +608,10 @@
    "kid": "isaac",
    "course": "INDIVIDUALS AND SOCIETIES 6: Tumolo IaS Hr. 4",
    "due": "2026-12-03T23:59:00-05:00",
-   "status": "upcoming",
-   "verified": "2026-12-03 daily summary",
-   "note": "Listed as due Thu Dec 3 in the Dec 3 Daily Schoology Summary upcoming list. Not in Overdue."
+   "status": "completed",
+   "verified": "2026-12-04 daily summary",
+   "note": "Submitted Dec 3 and graded A+ per Dec 4 Daily Schoology Summary.",
+   "completedAt": "2026-12-03"
   },
   {
    "id": "desmond-ias-mastery-check-20261203",
@@ -638,9 +619,10 @@
    "kid": "desmond",
    "course": "INDIVIDUALS AND SOCIETIES 6: Tumolo IaS Hr. 4",
    "due": "2026-12-03T23:59:00-05:00",
-   "status": "upcoming",
-   "verified": "2026-12-03 daily summary",
-   "note": "Listed as due Thu Dec 3 in the Dec 3 Daily Schoology Summary upcoming list. Not in Overdue."
+   "status": "completed",
+   "verified": "2026-12-04 daily summary",
+   "note": "Submitted Dec 3 and graded A+ per Dec 4 Daily Schoology Summary.",
+   "completedAt": "2026-12-03"
   },
   {
    "id": "isaac-sci-activities-2-2-2-3-20261203",
@@ -658,9 +640,9 @@
    "kid": "isaac",
    "course": "SCIENCES 6: 2nd Hour",
    "due": "2026-12-03T23:59:00-05:00",
-   "status": "upcoming",
-   "verified": "2026-12-03 daily summary",
-   "note": "Listed as due Thu Dec 3 in the Dec 3 Daily Schoology Summary upcoming list. Not in Overdue."
+   "status": "overdue",
+   "verified": "2026-12-04 daily summary",
+   "note": "Overdue per Dec 4 Daily Schoology Summary (due Thu Dec 3 11:59pm, 1 day overdue)."
   },
   {
    "id": "isaac-sci-measure-quiz1-20261203",
@@ -668,9 +650,39 @@
    "kid": "isaac",
    "course": "SCIENCES 6: 2nd Hour",
    "due": "2026-12-03T23:59:00-05:00",
+   "status": "overdue",
+   "verified": "2026-12-04 daily summary",
+   "note": "Overdue per Dec 4 Daily Schoology Summary (due Thu Dec 3 11:59pm, 1 day overdue)."
+  },
+  {
+   "id": "isaac-escape-room-20261204",
+   "title": "Escape Room (multiplying decimals)",
+   "kid": "isaac",
+   "course": "ADVANCED MATHEMATICS 6: 3rd Hour",
+   "due": "2026-12-04T23:59:00-05:00",
    "status": "upcoming",
-   "verified": "2026-12-03 daily summary",
-   "note": "Listed as due Thu Dec 3 in the Dec 3 Daily Schoology Summary upcoming list. Not in Overdue."
+   "verified": "2026-12-04 daily summary",
+   "url": "https://app.schoology.com/course/8505185403/preview/126048205/parent?url=assignment/8649003095"
+  },
+  {
+   "id": "desmond-escape-room-20261204",
+   "title": "Escape Room (multiplying decimals)",
+   "kid": "desmond",
+   "course": "ADVANCED MATHEMATICS 6: 3rd Hour",
+   "due": "2026-12-04T23:59:00-05:00",
+   "status": "upcoming",
+   "verified": "2026-12-04 daily summary",
+   "url": "https://app.schoology.com/course/8505185403/preview/126048204/parent?url=assignment/8649003095"
+  },
+  {
+   "id": "desmond-khan-academy-20261217",
+   "title": "Khan Academy (12/17) ----- Learn About It, Practice It, Evidence of Learning",
+   "kid": "desmond",
+   "course": "ACAD RESRC 6: 1st Hour: Hufflepuff",
+   "due": "2026-12-17T23:59:00-05:00",
+   "status": "upcoming",
+   "verified": "2026-12-04 daily summary",
+   "url": "https://app.schoology.com/course/8505185342/preview/126048204/parent?url=assignment/8514862075"
   }
  ],
  "activities": [
@@ -727,22 +739,6 @@
    "kid": "dax",
    "source": "kolpakjo@northvilleschools.org (Mr. Kolpak) 'Music Informance Save the Date(s)!!' Thu Oct 29 ~1:18pm ET, attached flyer '2026-27 Moraine Informance STD'",
    "note": "Save the date: 3rd grade spring music informance on April 20 (Dax's grade). Flyer also lists 1st grade April 6 and 5th grade May 4. No time or location given yet."
-  },
-  {
-   "title": "Hillside 6th Grade Band Concert",
-   "when": "2026-12-03T18:00:00-05:00",
-   "end": "2026-12-03T18:30:00-05:00",
-   "where": "Hillside Cafetorium",
-   "kid": "both",
-   "source": "nugentto@northvilleschools.org 'Hillside 6th Grade Band Performance Reminder' Wed Nov 4 ~7:56am ET",
-   "note": "Arrive 5:40pm at the Hillside Band Room in full uniform with instrument and music; seated 5:55pm; concert 6:00pm, done about 6:30pm (take instruments home). Dress: solid white long-sleeve dress shirt or blouse, solid black pants (no jeans or athletic pants), black or dark socks, all-black closed-toe shoes (no white, no Crocs), no hats or large bows. Excused-absence requests must be written and signed or emailed by Thu Nov 19; excused students perform for the teacher Nov 20-24. Email did not name a child; both boys are in Band 6. BAND: any absence request is draft-only via Chief."
-  },
-  {
-   "title": "Hillside Band Concert reminder (Schoology calendar)",
-   "when": "2026-12-03T18:00:00-05:00",
-   "kid": "both",
-   "source": "Nov 12 Daily Schoology Summary",
-   "note": "Schoology calendar also lists Band Concert Thu Dec 3, 6:00pm for both boys (matches the Hillside 6th Grade Band Concert item)."
   },
   {
    "title": "Hillside: Learner to Leader service series (informational)",
