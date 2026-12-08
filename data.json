@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T15:35:00-05:00",
- "note": "Mon Dec 7 ~3:35pm ET afternoon watch. No new school email since the Dec 7 Daily Schoology Summary (6:00am ET), which the morning watch covered. Overdue Submissions empty for Isaac, Desmond and Dax. Tomorrow Tue Dec 8: Absolute Location practice due 11:59pm (both) and Isaac French Quiz Unit 3; Thu Dec 10 Finding our Way vocab (both); Fri Dec 11 Band vocab assessment and PE participation; Mon Dec 14 Practice Journal Wks 5-6. Calendars checked this afternoon: Moraine lists orsa Credit Union Branch Day (all day) today Mon Dec 7; Hillside athletics has Boys 7/8 basketball vs Sarah G. Banks today 4pm/5pm (7th/8th grade); district lists Board of Education Committee of the Whole Tue Dec 8 6:30-8:30pm at Old Village School. No FinalForms or new teacher mail. No browser portal pulls.",
+ "updated": "2026-12-08T06:45:00-05:00",
+ "note": "Tue Dec 8 ~6:45am ET morning watch. Dec 8 Daily Schoology Summary arrived (6:00am ET) for Dax, Desmond, and Isaac. Overdue Submissions empty for all three; no separate Overdue Submissions email. New upcoming in that summary: Practice Mastery Check - Absolute Location due today 11:59pm (both); Desmond Chap. 9-12 Note-taking Page and Chap. 9-12 Quiz due Wed Dec 9 2:59pm; Desmond French EF Unit 2 Textbook Packet Fri Dec 11, and Progress Tracker, Workbook Packet, and Listening/Reading Mastery Checks Thu Dec 17. Also today: Absolute Location practice 11:59pm (both) and Isaac French Quiz Unit 3. Desmond submitted FW 3: Choice (12/7) Dec 7 at 8:51am. Isaac received 7/7 on Activity 3.1 - Investigating Matter Dec 7 at 9:38am. Desmond Sciences grade list shows States of Matter Phase Changes 0/2; not in the Overdue list, so not marked missing or overdue. Desmond French course grade is A (the Dec 7 summary showed A+). Mr. Timm PE post Dec 7: bowling-quiz reassessment until Dec 18; print the study guide and have a parent/guardian sign it. Dropped completed Practice - Multiplying Decimals Pixel Art (both, completed Dec 2, about 6 days). Calendars: regular school day. Pickups Hillside 3:03pm, Moraine 3:45pm. No Hillside or Moraine student events today. Wed Dec 9 Hillside athletics Boys 7/8 basketball @ Meads Mill (7th/8th grade). District: Board of Education Committee of the Whole tonight 6:30pm and Special Call meeting 7:00pm at Old Village School (ParentSquare agenda Mon Dec 7 ~4:12pm ET). Winter Recess begins end of day Fri Dec 18. No new FinalForms or teacher mail. No browser portal pulls.",
  "kids": [
   {
    "id": "isaac",
@@ -509,30 +509,6 @@
    "note": "Due Mon Dec 14 11:59pm per the Dec 1 Daily Schoology Summary. Locks 12/18."
   },
   {
-   "id": "isaac-pixel-art-multdec-20261203",
-   "title": "Practice - Multiplying Decimals Pixel Art",
-   "kid": "isaac",
-   "course": "ADVANCED MATHEMATICS 6: 3rd Hour",
-   "due": "2026-12-03T09:00:00-05:00",
-   "status": "completed",
-   "url": "https://app.schoology.com/course/8505185403/preview/126048205/parent?url=assignment/8649003086",
-   "verified": "2026-12-03 daily summary",
-   "note": "The Dec 3 Daily Schoology Summary Recent Activity says Isaac submitted an item to Practice - Multiplying Decimals Pixel Art Dec 2 at 10:24 am. Stays ~5 days.",
-   "completedAt": "2026-12-02"
-  },
-  {
-   "id": "desmond-pixel-art-multdec-20261203",
-   "title": "Practice - Multiplying Decimals Pixel Art",
-   "kid": "desmond",
-   "course": "ADVANCED MATHEMATICS 6: 3rd Hour",
-   "due": "2026-12-03T09:00:00-05:00",
-   "status": "completed",
-   "url": "https://app.schoology.com/course/8505185403/preview/126048204/parent?url=assignment/8649003086",
-   "verified": "2026-12-03 daily summary",
-   "note": "The Dec 3 Daily Schoology Summary Recent Activity says Desmond submitted an item to Practice - Multiplying Decimals Pixel Art Dec 2 at 10:39 am. Stays ~5 days.",
-   "completedAt": "2026-12-02"
-  },
-  {
    "id": "isaac-ias-mastery-check-20261203",
    "title": "U.2.2.5.3 - Practice Mastery Check - Compass and Direction",
    "kid": "isaac",
@@ -675,6 +651,127 @@
    "status": "upcoming",
    "verified": "2026-12-07 daily summary",
    "note": "Fri Dec 11 per the Dec 7 Daily Schoology Summary; no time given."
+  },
+  {
+   "id": "isaac-ias-mastery-absolute-location-20261208",
+   "title": "U.2.2.6.4 - Practice Mastery Check - Absolute Location",
+   "kid": "isaac",
+   "course": "INDIVIDUALS AND SOCIETIES 6: Tumolo IaS Hr. 4",
+   "due": "2026-12-08T23:59:00-05:00",
+   "status": "upcoming",
+   "url": "https://app.schoology.com/course/8505187168/preview/126048205/parent?url=assignment/8671349203",
+   "verified": "2026-12-08 daily summary",
+   "note": "Due Tue Dec 8 11:59pm per the Dec 8 Daily Schoology Summary upcoming list. Not in Overdue Submissions."
+  },
+  {
+   "id": "desmond-ias-mastery-absolute-location-20261208",
+   "title": "U.2.2.6.4 - Practice Mastery Check - Absolute Location",
+   "kid": "desmond",
+   "course": "INDIVIDUALS AND SOCIETIES 6: Tumolo IaS Hr. 4",
+   "due": "2026-12-08T23:59:00-05:00",
+   "status": "upcoming",
+   "url": "https://app.schoology.com/course/8505187168/preview/126048204/parent?url=assignment/8671349203",
+   "verified": "2026-12-08 daily summary",
+   "note": "Due Tue Dec 8 11:59pm per the Dec 8 Daily Schoology Summary upcoming list. Not in Overdue Submissions."
+  },
+  {
+   "id": "desmond-chap9-12-notes-20261209",
+   "title": "Chap. 9-12 Note-taking Page",
+   "kid": "desmond",
+   "course": "LANGUAGE AND LITERATURE 6",
+   "due": "2026-12-09T14:59:00-05:00",
+   "status": "upcoming",
+   "url": "https://app.schoology.com/course/8505187334/preview/126048204/parent?url=assignment/8666532472",
+   "verified": "2026-12-08 daily summary",
+   "note": "Due Wed Dec 9 2:59pm per the Dec 8 Daily Schoology Summary."
+  },
+  {
+   "id": "desmond-chap9-12-quiz-20261209",
+   "title": "Chap. 9-12 Quiz: TWGTB-1963",
+   "kid": "desmond",
+   "course": "LANGUAGE AND LITERATURE 6",
+   "due": "2026-12-09T14:59:00-05:00",
+   "status": "upcoming",
+   "url": "https://app.schoology.com/course/8505187334/preview/126048204/parent?url=assignment/8666531745",
+   "verified": "2026-12-08 daily summary",
+   "note": "Due Wed Dec 9 2:59pm per the Dec 8 Daily Schoology Summary."
+  },
+  {
+   "id": "desmond-french-ef-u2-textbook-20261211",
+   "title": "EF: Unit 2: Les objets et les ordres dans la salle de classe : Textbook Packet",
+   "kid": "desmond",
+   "course": "LANG ACQ-FRENCH 6: 5A: French 6: Hillside",
+   "due": "2026-12-11",
+   "status": "upcoming",
+   "url": "https://app.schoology.com/course/8505187256/preview/126048204/parent?url=assignment/8656038598",
+   "verified": "2026-12-08 daily summary",
+   "note": "Listed Fri Dec 11 per the Dec 8 Daily Schoology Summary; no time given."
+  },
+  {
+   "id": "desmond-french-ef-u2-progress-20261217",
+   "title": "EF: Unit 2: Les objets et les ordres dans la salle de classe : Progress Tracker",
+   "kid": "desmond",
+   "course": "LANG ACQ-FRENCH 6: 5A: French 6: Hillside",
+   "due": "2026-12-17",
+   "status": "upcoming",
+   "url": "https://app.schoology.com/course/8505187256/preview/126048204/parent?url=assignment/8656038604",
+   "verified": "2026-12-08 daily summary",
+   "note": "Listed Thu Dec 17 per the Dec 8 Daily Schoology Summary; no time given."
+  },
+  {
+   "id": "desmond-french-ef-u2-workbook-20261217",
+   "title": "EF: Unit 2: Les objets et les ordres dans la salle de classe : Workbook Packet",
+   "kid": "desmond",
+   "course": "LANG ACQ-FRENCH 6: 5A: French 6: Hillside",
+   "due": "2026-12-17",
+   "status": "upcoming",
+   "url": "https://app.schoology.com/course/8505187256/preview/126048204/parent?url=assignment/8656038599",
+   "verified": "2026-12-08 daily summary",
+   "note": "Listed Thu Dec 17 per the Dec 8 Daily Schoology Summary; no time given."
+  },
+  {
+   "id": "desmond-french-ef-u2-listening-20261217",
+   "title": "EF: Unit 2: Les objets et les ordres dans la salle de classe: Mastery Check: Listening (Step #21)",
+   "kid": "desmond",
+   "course": "LANG ACQ-FRENCH 6: 5A: French 6: Hillside",
+   "due": "2026-12-17",
+   "status": "upcoming",
+   "url": "https://app.schoology.com/course/8505187256/preview/126048204/parent?url=assignment/8656038601",
+   "verified": "2026-12-08 daily summary",
+   "note": "Listed Thu Dec 17 per the Dec 8 Daily Schoology Summary; no time given."
+  },
+  {
+   "id": "desmond-french-ef-u2-reading-20261217",
+   "title": "EF: Unit 2: Les objets et les ordres dans la salle de classe: Mastery Check: Reading (Step #20)",
+   "kid": "desmond",
+   "course": "LANG ACQ-FRENCH 6: 5A: French 6: Hillside",
+   "due": "2026-12-17",
+   "status": "upcoming",
+   "url": "https://app.schoology.com/course/8505187256/preview/126048204/parent?url=assignment/8656038600",
+   "verified": "2026-12-08 daily summary",
+   "note": "Listed Thu Dec 17 per the Dec 8 Daily Schoology Summary; no time given."
+  },
+  {
+   "id": "desmond-fw3-choice-20261207",
+   "title": "FW 3: Choice (12/7) ----- Learn About It, Evidence of Learning",
+   "kid": "desmond",
+   "due": "2026-12-07",
+   "status": "completed",
+   "url": "https://app.schoology.com/assignment/8514863738",
+   "verified": "2026-12-08 daily summary",
+   "completedAt": "2026-12-07",
+   "note": "Dec 8 Daily Schoology Summary Recent Activity: Desmond Velthoven submitted an item to FW 3: Choice (12/7) Dec 7 at 8:51 am. Course not named on that line. Stays ~5 days."
+  },
+  {
+   "id": "isaac-sci-activity-3-1-20261207",
+   "title": "Activity 3.1 - Investigating Matter",
+   "kid": "isaac",
+   "course": "SCIENCES 6: 2nd Hour",
+   "status": "completed",
+   "url": "https://app.schoology.com/assignment/8671426484",
+   "verified": "2026-12-08 daily summary",
+   "completedAt": "2026-12-07",
+   "note": "Dec 8 Daily Schoology Summary: Isaac received 7/7 for Activity 3.1 - Investigating Matter Dec 7 at 9:38 am; also shown 7/7 in his Sciences grade list. Stays ~5 days."
   }
  ],
  "activities": [
@@ -763,7 +860,7 @@
    "title": "Mr. Timm (PE): fitness-sheet zeros and bowling quiz",
    "kid": "both",
    "source": "Dec 1 Daily Schoology Summary Recent Activity (Phil Timm post Nov 30 at 7:47am, both PE 5B and PE 7A)",
-   "note": "Mr. Timm: if you received a 0 for not turning in your fitness sheet, he will allow you to turn it in up until Friday for some credit. Also quiz for bowling on Tuesday B day and Wednesday for A day. Bring a pencil. (Desmond already submitted his Fitness Sheet Nov 29 4:07pm. The post does not name a child.)"
+   "note": "Mr. Timm: if you received a 0 for not turning in your fitness sheet, he will allow you to turn it in up until Friday for some credit. Also quiz for bowling on Tuesday B day and Wednesday for A day. Bring a pencil. (Desmond already submitted his Fitness Sheet Nov 29 4:07pm. The post does not name a child.) Dec 8 Daily Schoology Summary Recent Activity: Phil Timm posted Dec 7 at 8:07 am (both PE 5B and PE 7A): Reassessment details: Print off your study guide have a parent/guardian sign it. This is your ticket to reassess for the bowling quiz. You will reassess in gym class. You have until Dec 18th to do this. The study guide is in the bowling lessons."
   },
   {
    "title": "Moraine Penguin's Raft (2nd week of December)",
