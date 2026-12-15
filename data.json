@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T06:50:00-05:00",
+  "updated": "2026-12-15T06:55:00-05:00",
   "note": "Tue Dec 15 ~6:50am ET morning watch. Dec 15 Daily Schoology Summary arrived (6:00am ET) for Dax, Desmond, Isaac. OVERDUE: Isaac 2 items: Measurement Interactive Lab (Sciences 6, due Dec 11, 4 days) and Practice Journal Weeks 5 & 6 (Band, due Dec 14, 1 day; locks 12/18). Desmond 1 item: NewsELA Article and Quiz: Freedom Riders (Language and Literature 6, due Dec 14 2:59pm). Dax: no Schoology items. No separate Overdue Submissions email. Today Tue Dec 15: Unit 3 Math TEST (both); Band Playing Test p.10 #55 (both); Math Pixel Art 9:00am (both); Desmond Chap. 13-Epilogue Note-taking and Quiz 2:59pm; Mrs. Harris Measurement assessment Tue/Wed. Wed Dec 16: Desmond book/movie and Palace of Olympus; Isaac C/L activities D-G; Dax PTA Dine to Donate. Thu Dec 17: IaS EoL (both), Desmond French Unit 2 items; instruments home. Fri Dec 18: condensed schedule, Candy Cane Cinema 1:40pm. New teacher email: Ms. Nugent band updates. No FinalForms. Web calendars not re-read this run. No browser portal pulls.\n\nPrior: Mon Dec 14 ~3:35pm ET afternoon watch. Since the 6:00am Daily Schoology Summary: no new Schoology, Overdue Submissions, FinalForms, or teacher email. One new ParentSquare post (Hillside, 2:02pm ET): GiftCrowd Giving for Staff (holiday staff gifts, optional; no deadline in snippet). OVERDUE unchanged from morning: Isaac 1 (Measurement Interactive Lab, Sciences 6, due Dec 11); Desmond none; Dax none. Tue Dec 15: Unit 3 Math TEST and Band Playing Test (both). Web calendars not re-read this afternoon. No browser portal pulls.\n\nPrior: Mon Dec 14 ~6:50am ET morning watch. Dec 14 Daily Schoology Summary arrived (6:00am ET) for Dax, Desmond, Isaac. OVERDUE: Isaac 1 item: Measurement Interactive Lab (Upload Here!), Sciences 6, due Fri Dec 11 11:59pm, 3 days overdue. Desmond: none listed (the Chap. 9-12 Quiz is no longer in his overdue list; email does not say submitted, so not marked complete). Dax: no Schoology items. No separate Overdue Submissions email. Due today Mon Dec 14: Desmond NewsELA Freedom Riders (2:59pm); both Screencastify IaS video (11:59pm); Isaac Practice Journal Wks 5&6 (Desmond submitted Dec 13). Tue Dec 15: Unit 3 Math TEST (fractions & decimals) and Band Playing Test p.10 #55 William Tell (both); Desmond Chap. 13-Epilogue Note-taking and Quiz (2:59pm); Mrs. Harris Measurement assessment Tue/Wed. Wed Dec 16: Desmond Finish 2Q book/movie and Palace of Olympus Instagram Pages. Thu Dec 17: both IaS EoL Knowing and Understanding; Desmond French Unit 2 items. Recent: Isaac received B- on PE Fitness Sheet. ParentSquare: Moraine Penguin's Raft (Dec 13), PTA Dine to Donate @ Panera Dec 16; Moraine staff off email during break. Hillside Highlights and NPS Community FYI from Dec 11 already seen. No FinalForms or teacher email. Spirit Week Dec 14-18: Mon socks and hat. Pickups today: Hillside 3:03pm, Moraine 3:45pm. Web calendars not re-read this run. No browser portal pulls.\n\nPrior: Fri Dec 11 ~3:35pm ET afternoon watch. Since the 6:00am Daily Schoology Summary: no new Schoology, Overdue Submissions, FinalForms, or ParentSquare email. One teacher email (Mrs. Harris, 6th Grade Science, 3:08pm ET): weekly update; Measurement assessment on Tue Dec 15 and Wed Dec 16 (now on the board). OVERDUE unchanged: Desmond 1 item (Chap. 9-12 Quiz); Isaac none; Dax none. No events tonight or tomorrow found on the board. Web calendars not re-read this afternoon. No browser portal pulls.\n\nPrior: Fri Dec 11 ~6:45am ET morning watch. Dec 11 Daily Schoology Summary arrived (6:00am ET) for Dax, Desmond, Isaac. OVERDUE: Desmond 1 item: Chap. 9-12 Quiz: TWGTB-1963 (Language and Literature 6), due Wed Dec 9 2:59pm, 2 days overdue. Isaac: none (Wordsearch #2 Mathematics now shows 1/1 and is out of Overdue). Dax: no Schoology items. No separate Overdue Submissions email. Due today Fri Dec 11: PE 12-11 Participation and Band 6 Vocabulary Assessment (both), Isaac Lesson 20 Return of Long Division (9:00am) and Measurement Interactive Lab (11:59pm), Desmond French Textbook P",
   "kids": [
     {
@@ -858,9 +858,37 @@
       "status": "upcoming",
       "verified": "2026-12-15 daily summary",
       "note": "Wed Dec 16 event per the Dec 15 Daily Schoology Summary; no time given."
+    },
+    {
+      "id": "isaac-band-william-tell-45-20261215",
+      "title": "#45 William Tell Playing Test Locks 1/7 @8:15 am",
+      "kid": "isaac",
+      "course": "ARTS-BAND 6: ARTS-BAND 6",
+      "due": "2026-12-15T23:59:00-05:00",
+      "status": "upcoming",
+      "verified": "2026-12-15 daily summary",
+      "note": "Listed under Tuesday, December 15, 2026 at 11:59pm in the Dec 15 Daily Schoology Summary, separately from the event Playing Test: Pge 10 #55 William Tell. Locks 1/7 at 8:15am."
+    },
+    {
+      "id": "desmond-band-william-tell-45-20261215",
+      "title": "#45 William Tell Playing Test Locks 1/7 @8:15 am",
+      "kid": "desmond",
+      "course": "ARTS-BAND 6: ARTS-BAND 6",
+      "due": "2026-12-15T23:59:00-05:00",
+      "status": "upcoming",
+      "verified": "2026-12-15 daily summary",
+      "note": "Listed under Tuesday, December 15, 2026 at 11:59pm in the Dec 15 Daily Schoology Summary, separately from the event Playing Test: Pge 10 #55 William Tell. Locks 1/7 at 8:15am."
     }
   ],
   "activities": [
+    {
+      "title": "Hillside Winter Spirit Week, Dec 14-18 (Isaac and Desmond)",
+      "kid": "both",
+      "when": "2026-12-14",
+      "source": "Katie Pinkel (pinkelca@northvilleschools.org) 'Upcoming Spirit Week' Thu Dec 10 2:50pm ET",
+      "url": "https://drive.google.com/file/d/1ZLOTmpaFUpMExRXO1RatBlE1cLeR5IHc/view",
+      "note": "Katie shared next week's Spirit Day calendar with students and sent the copy home to families. She has previously written the sixth-grade science updates. Mon Dec 14: Mistle-toes & Top Day, wear festive winter socks and a hat. Tue Dec 15: Tacky Tuesday Shirt Day, a funny or unattractive winter sweater or shirt. Wed Dec 16: Blue and White Out / Candy Cane Day, blue and white or red and white. Thu Dec 17: Throw Down Day, Grinch vs. Santa attire. Fri Dec 18: 'Twas the Night Before Break, coziest winter attire. The email itself does not name the school."
+    },
     {
       "title": "Winter Recess begins end of day Fri Dec 18",
       "kid": "both",
