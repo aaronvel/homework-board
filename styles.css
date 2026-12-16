@@ -149,6 +149,7 @@ h1 { margin: 0.15rem 0 0; font-size: 2rem; font-weight: 600; }
   vertical-align: middle;
 }
 .chip.missing { background: #fee2e2; color: var(--missing); }
+.chip.overdue { background: #fee2e2; color: var(--missing); }
 .chip.upcoming { background: #ffedd5; color: var(--upcoming); }
 .chip.completed { background: #ecfccb; color: var(--done); }
 .chip.submitted { background: #ccfbf1; color: var(--submitted); }

@@ -127,6 +127,8 @@ function activityCard(a) {
 function renderHomework() {
   const items = (state.data.assignments || []).filter((a) => matchKid(a.kid));
   const missing = items.filter((a) => a.status === "missing");
+  const overdue = items.filter((a) => a.status === "overdue");
+  const other = items.filter((a) => a.status && !["missing", "overdue", "upcoming"].includes(a.status) && !isDone(a.status));
   const upcoming = items.filter((a) => a.status === "upcoming" || !a.status);
   const done = items.filter((a) => isDone(a.status));
 
@@ -142,10 +144,12 @@ function renderHomework() {
   }
 
   $("panel-homework").innerHTML =
+    block("Overdue", overdue) +
     block("Missing", missing) +
     block("Upcoming", upcoming) +
+    block("Other", other) +
     block("Done", done) +
-    (!missing.length && !upcoming.length && !done.length ? `<p class="empty">Nothing for this filter.</p>` : "");
+    (!overdue.length && !missing.length && !upcoming.length && !other.length && !done.length ? `<p class="empty">Nothing for this filter.</p>` : "");
 }
 
 function renderActivities() {
