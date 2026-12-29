@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T15:35:30-05:00",
-  "note": "Mon Dec 28 ~3:34pm ET afternoon watch. Winter recess: no school tonight or tomorrow (Tue Dec 29); classes resume Mon Jan 4. No new Schoology email since the Mon Dec 28 6:00am ET Daily Summary (covers 12/27/26-12/28/26). No separate Overdue Submissions email, and no ParentSquare, FinalForms, ClassDojo, or teacher email since the morning watch. Since this morning: Lifetouch photo-sale promos for the three kids, a Hillside/Jostens yearbook promo, and a Northville Education Foundation holiday thank-you. None of those are schoolwork, so they are not on the board. OVERDUE: Isaac 1 item, Lesson 6 Check (Evidence of Learning), SCIENCES 6, due Thu Dec 17 11:59pm, 11 days overdue in the Dec 28 summary. Desmond: none (Overdue Submissions empty). Dax: no Schoology items. Still open with no new status: both twins Fraction/Decimal/Percent Pixel Art (due Fri Dec 18 9:00am), not scored and not overdue. Upcoming items listed again in the Dec 28 summary: Playing Test Page 14 #65 (Thu Jan 7), 1-8 Participation (Fri Jan 8), Practice Journal Weeks 7 & 8 (Mon Jan 11 11:59pm, locks 1/22 11:30am), 1-22 Participation (Fri Jan 22), for both twins. Calendars read this afternoon (Hillside, Moraine, district, Hillside athletics): Winter Recess all day today and tomorrow, and through Fri Jan 1. No school pickups tonight or tomorrow. No athletics events listed during recess; next listed athletics item is Sat Jan 9 cheer, not tied to these kids. No conflicts. No FinalForms email, so no coach-vs-calendar differences. Hygiene: no completed items on the board to age off. Winter Recess activity stays through its end. Soft-watch open items kept. No browser portal pulls.",
+  "updated": "2026-12-29T06:38:38-05:00",
+  "note": "Tue Dec 29 ~6:40am ET morning watch. Winter recess: no school today; classes resume Mon Jan 4. Schoology Daily Summary arrived Tue Dec 29 6:00am ET (covers 12/28/26-12/29/26). No separate Overdue Submissions email, and no ParentSquare, FinalForms, ClassDojo, or teacher email since the Mon Dec 28 afternoon watch. OVERDUE: Isaac 1 item, Lesson 6 Check (Evidence of Learning), SCIENCES 6, due Thu Dec 17 11:59pm, 12 days overdue in the Dec 29 summary. Desmond: none (Overdue Submissions empty). Dax: no Schoology items. Still open with no new status: both twins Fraction/Decimal/Percent Pixel Art (due Fri Dec 18 9:00am), not scored and not overdue. Upcoming items listed again in the Dec 29 summary: Playing Test Page 14 #65 (Thu Jan 7), 1-8 Participation (Fri Jan 8), Practice Journal Weeks 7 & 8 (Mon Jan 11 11:59pm, locks 1/22 11:30am), 1-22 Participation (Fri Jan 22), for both twins. Calendars read this morning (Hillside, Moraine, district, Hillside athletics): Winter Recess all day today, and through Fri Jan 1. No school pickups today. No athletics events listed during recess; next listed athletics item is Sat Jan 9 cheer, not tied to these kids. No conflicts. No FinalForms email, so no coach-vs-calendar differences. Hygiene: no completed items on the board to age off. Winter Recess activity stays through its end. Soft-watch open items kept. No browser portal pulls.",
   "kids": [
     {
       "id": "isaac",
@@ -620,9 +620,9 @@
       "course": "SCIENCES 6: 2nd Hour",
       "due": "2026-12-17T23:59:00-05:00",
       "status": "overdue",
-      "verified": "2026-12-28 daily summary",
+      "verified": "2026-12-29 daily summary",
       "url": "https://app.schoology.com/course/8505187890/preview/126048205/parent?url=assignment/8538548706",
-      "note": "Still in Overdue Submissions (1) for Isaac in the Dec 26, Dec 27, and Dec 28 Daily Schoology Summaries: Lesson 6 Check (Evidence of Learning), SCIENCES 6, due Thu Dec 17 11:59pm. The Dec 28 summary says 11 days overdue. No separate Overdue Submissions email."
+      "note": "Still in Overdue Submissions (1) for Isaac in the Dec 26, Dec 27, Dec 28, and Dec 29 Daily Schoology Summaries: Lesson 6 Check (Evidence of Learning), SCIENCES 6, due Thu Dec 17 11:59pm. The Dec 29 summary says 12 days overdue. No separate Overdue Submissions email."
     },
     {
       "id": "isaac-band-playing-test-65-20270107",
@@ -721,7 +721,7 @@
       "status": "upcoming",
       "verified": "2026-12-18 daily summary",
       "url": "https://app.schoology.com/course/8505185403/preview/126048205/parent?url=assignment/8687750366",
-      "note": "Listed due Fri Dec 18 9:00am in the Dec 18 Daily Schoology Summary. No score or submission stated in the Dec 19 through Dec 28 summaries, and not listed as overdue. Kept open."
+      "note": "Listed due Fri Dec 18 9:00am in the Dec 18 Daily Schoology Summary. No score or submission stated in the Dec 19 through Dec 29 summaries, and not listed as overdue. Kept open."
     },
     {
       "id": "desmond-fdp-pixel-art-20261218",
@@ -732,7 +732,7 @@
       "status": "upcoming",
       "verified": "2026-12-18 daily summary",
       "url": "https://app.schoology.com/course/8505185403/preview/126048204/parent?url=assignment/8687750366",
-      "note": "Listed due Fri Dec 18 9:00am in the Dec 18 Daily Schoology Summary. No score or submission stated in the Dec 19 through Dec 28 summaries, and not listed as overdue. Kept open."
+      "note": "Listed due Fri Dec 18 9:00am in the Dec 18 Daily Schoology Summary. No score or submission stated in the Dec 19 through Dec 29 summaries, and not listed as overdue. Kept open."
     }
   ],
   "activities": [
