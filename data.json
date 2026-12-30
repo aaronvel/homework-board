@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T15:29:10-05:00",
-  "note": "Tue Dec 29 ~3:32pm ET afternoon watch. Winter recess: no school tonight or tomorrow (Wed Dec 30); classes resume Mon Jan 4. No new Schoology email since the Tue Dec 29 6:00am ET Daily Summary (covers 12/28/26-12/29/26). No separate Overdue Submissions email, and no ParentSquare, FinalForms, ClassDojo, or teacher email since the morning watch. Since this morning: Lifetouch photo-sale promos for the three kids. Those are not schoolwork, so they are not on the board. OVERDUE: Isaac 1 item, Lesson 6 Check (Evidence of Learning), SCIENCES 6, due Thu Dec 17 11:59pm, 12 days overdue in the Dec 29 summary. Desmond: none (Overdue Submissions empty). Dax: no Schoology items. Still open with no new status: both twins Fraction/Decimal/Percent Pixel Art (due Fri Dec 18 9:00am), not scored and not overdue. Upcoming items listed again in the Dec 29 summary: Playing Test Page 14 #65 (Thu Jan 7), 1-8 Participation (Fri Jan 8), Practice Journal Weeks 7 & 8 (Mon Jan 11 11:59pm, locks 1/22 11:30am), 1-22 Participation (Fri Jan 22), for both twins. Calendars read this afternoon (Hillside, Moraine, district, Hillside athletics): Winter Recess all day today and tomorrow, and through Fri Jan 1. No school pickups tonight or tomorrow. No athletics events listed during recess; next listed athletics item is Sat Jan 9 cheer, not tied to these kids. No conflicts. No FinalForms email, so no coach-vs-calendar differences. Hygiene: no completed items on the board to age off. Winter Recess activity stays through its end. Soft-watch open items kept. No browser portal pulls.",
+  "updated": "2026-12-30T06:42:02-05:00",
+  "note": "Wed Dec 30 ~6:40am ET morning watch. Winter recess: no school today (Wed Dec 30); classes resume Mon Jan 4. Schoology Daily Summary arrived Wed Dec 30 6:00am ET (covers 12/29/26-12/30/26). No separate Overdue Submissions email, and no ParentSquare, FinalForms, ClassDojo, or teacher email since the Tue Dec 29 afternoon watch. OVERDUE: Isaac 1 item, Lesson 6 Check (Evidence of Learning), SCIENCES 6, due Thu Dec 17 11:59pm, 13 days overdue in the Dec 30 summary. Desmond: none (Overdue Submissions empty). Dax: no Schoology items. Still open with no new status: both twins Fraction/Decimal/Percent Pixel Art (due Fri Dec 18 9:00am), not scored and not overdue. Upcoming items listed again in the Dec 30 summary: Playing Test Page 14 #65 (Thu Jan 7), 1-8 Participation (Fri Jan 8), Practice Journal Weeks 7 & 8 (Mon Jan 11 11:59pm, locks 1/22 11:30am), 1-22 Participation (Fri Jan 22), for both twins. Calendars read this morning (Hillside, Moraine, district, Hillside athletics): Winter Recess all day today, Thu Dec 31, and Fri Jan 1. Classes Resume Mon Jan 4 on Hillside, Moraine, and district calendars. No school pickups today. No athletics events listed during recess; next listed athletics item is Sat Jan 9 cheer, not tied to these kids. No conflicts. No FinalForms email, so no coach-vs-calendar differences. Hygiene: no completed items on the board to age off. Winter Recess activity stays through its end (Sun Jan 3). Soft-watch open items kept. No browser portal pulls.",
   "kids": [
     {
       "id": "isaac",
@@ -620,9 +620,9 @@
       "course": "SCIENCES 6: 2nd Hour",
       "due": "2026-12-17T23:59:00-05:00",
       "status": "overdue",
-      "verified": "2026-12-29 daily summary",
+      "verified": "2026-12-30 daily summary",
       "url": "https://app.schoology.com/course/8505187890/preview/126048205/parent?url=assignment/8538548706",
-      "note": "Still in Overdue Submissions (1) for Isaac in the Dec 26, Dec 27, Dec 28, and Dec 29 Daily Schoology Summaries: Lesson 6 Check (Evidence of Learning), SCIENCES 6, due Thu Dec 17 11:59pm. The Dec 29 summary says 12 days overdue. No separate Overdue Submissions email."
+      "note": "Still in Overdue Submissions (1) for Isaac in the Dec 26, Dec 27, Dec 28, Dec 29, and Dec 30 Daily Schoology Summaries: Lesson 6 Check (Evidence of Learning), SCIENCES 6, due Thu Dec 17 11:59pm. The Dec 30 summary says 13 days overdue. No separate Overdue Submissions email."
     },
     {
       "id": "isaac-band-playing-test-65-20270107",
@@ -721,7 +721,7 @@
       "status": "upcoming",
       "verified": "2026-12-18 daily summary",
       "url": "https://app.schoology.com/course/8505185403/preview/126048205/parent?url=assignment/8687750366",
-      "note": "Listed due Fri Dec 18 9:00am in the Dec 18 Daily Schoology Summary. No score or submission stated in the Dec 19 through Dec 29 summaries, and not listed as overdue. Kept open."
+      "note": "Listed due Fri Dec 18 9:00am in the Dec 18 Daily Schoology Summary. No score or submission stated in the Dec 19 through Dec 30 summaries, and not listed as overdue. Kept open."
     },
     {
       "id": "desmond-fdp-pixel-art-20261218",
@@ -732,7 +732,7 @@
       "status": "upcoming",
       "verified": "2026-12-18 daily summary",
       "url": "https://app.schoology.com/course/8505185403/preview/126048204/parent?url=assignment/8687750366",
-      "note": "Listed due Fri Dec 18 9:00am in the Dec 18 Daily Schoology Summary. No score or submission stated in the Dec 19 through Dec 29 summaries, and not listed as overdue. Kept open."
+      "note": "Listed due Fri Dec 18 9:00am in the Dec 18 Daily Schoology Summary. No score or submission stated in the Dec 19 through Dec 30 summaries, and not listed as overdue. Kept open."
     }
   ],
   "activities": [
@@ -740,8 +740,8 @@
       "title": "Winter Recess: no school Mon Dec 21 through Fri Jan 1; classes resume Mon Jan 4",
       "kid": "both",
       "when": "2026-12-21",
-      "source": "Hillside and Moraine website calendars (read Mon Dec 21); ParentSquare NPS Winter Recess Reminder Fri Dec 18 4:33pm ET; ParentSquare Hillside Highlights Fri Dec 18 3:33pm ET",
-      "note": "Winter recess began end of day Fri Dec 18. Hillside and Moraine calendars list Winter Recess all day Dec 21 through Jan 1 (calendar view ends Sat Jan 2). ParentSquare NPS Fri Dec 18 4:33pm ET: classes resume Monday, January 4, 2027. Hillside Highlights: see you back Monday, January 4, 2027.",
+      "source": "Hillside, Moraine, and district website calendars (read Wed Dec 30 morning); ParentSquare NPS Winter Recess Reminder Fri Dec 18 4:33pm ET; ParentSquare Hillside Highlights Fri Dec 18 3:33pm ET",
+      "note": "Winter recess began end of day Fri Dec 18. Hillside, Moraine, and district calendars list Winter Recess all day Dec 21 through Jan 1, and Classes Resume Monday, January 4. ParentSquare NPS Fri Dec 18 4:33pm ET: classes resume Monday, January 4, 2027. Hillside Highlights: see you back Monday, January 4, 2027.",
       "end": "2027-01-03"
     },
     {
